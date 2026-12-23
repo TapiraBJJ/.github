@@ -20,4 +20,6 @@
 
 **Приложение в разработке**
 
+[Instagram: @tapirabjj](https://www.instagram.com/tapirabjj/)
+
 </div>
