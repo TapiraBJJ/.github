@@ -20,6 +20,6 @@
 
 **Приложение в разработке**
 
-[Instagram: @tapirabjj](https://www.instagram.com/tapirabjj/)
+[Instagram: @tapirabjj](https://www.instagram.com/tapirabjj/) · [YouTube: @tapirabjj](https://www.youtube.com/@tapirabjj)
 
 </div>
