@@ -6,19 +6,19 @@
 
 **Your BJJ companion**
 
-Дневник тренировок по бразильскому джиу-джитсу для iOS и Android.
+A Brazilian Jiu-Jitsu training journal for iOS and Android.
 
 </div>
 
 ---
 
-| Дневник | Техники | Прогресс |
+| Journal | Techniques | Progress |
 |:---:|:---:|:---:|
-| Записывай тренировки: оценка, заметка, голосовое | Видео, цепочки приёмов и викторина | Серия, цели на неделю и трофеи |
+| Log your training: rating, notes, voice memos | Videos, technique chains and quizzes | Streaks, weekly goals and trophies |
 
 <div align="center">
 
-**Приложение в разработке**
+**The app is in development**
 
 [Instagram: @tapirabjj](https://www.instagram.com/tapirabjj/) · [YouTube: @tapirabjj](https://www.youtube.com/@tapirabjj)
 
